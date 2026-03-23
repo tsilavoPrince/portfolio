@@ -1,5 +1,5 @@
 // src/components/About.tsx
-import { useRef, useEffect } from "react";
+import { useRef} from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -10,13 +10,10 @@ import {
   Code2, 
   Rocket, 
   Heart, 
-  Coffee,
   Award,
   Users,
-  Zap,
   Target,
   Sparkles,
-  Calendar
 } from "lucide-react";
 
 // Enregistrer ScrollTrigger

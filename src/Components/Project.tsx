@@ -12,7 +12,6 @@ import {
   Globe,
   Database,
   Cpu,
-  Sparkles
 } from "lucide-react";
 
 const Projects: React.FC = () => {

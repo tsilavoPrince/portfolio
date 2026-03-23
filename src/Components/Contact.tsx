@@ -9,10 +9,6 @@ import {
   Clock,
   CheckCircle2,
   AlertCircle,
-  Github,
-  Linkedin,
-  Twitter,
-  Instagram
 } from "lucide-react";
 
 const Contact: React.FC = () => {
@@ -94,12 +90,12 @@ const Contact: React.FC = () => {
     }
   ];
 
-  const socialLinks = [
-    { icon: Github, label: "GitHub", url: "https://github.com/tsilavoPrince", color: "hover:text-white" },
-    { icon: Linkedin, label: "LinkedIn", url: "https://linkedin.com/in/tsilavo", color: "hover:text-blue-400" },
-    { icon: Twitter, label: "Twitter", url: "https://twitter.com/tsilavo", color: "hover:text-blue-300" },
-    { icon: Instagram, label: "Instagram", url: "https://instagram.com/tsilavo", color: "hover:text-pink-400" },
-  ];
+  // const socialLinks = [
+  //   { icon: Github, label: "GitHub", url: "https://github.com/tsilavoPrince", color: "hover:text-white" },
+  //   { icon: Linkedin, label: "LinkedIn", url: "https://linkedin.com/in/tsilavo", color: "hover:text-blue-400" },
+  //   { icon: Twitter, label: "Twitter", url: "https://twitter.com/tsilavo", color: "hover:text-blue-300" },
+  //   { icon: Instagram, label: "Instagram", url: "https://instagram.com/tsilavo", color: "hover:text-pink-400" },
+  // ];
 
   return (
     <section

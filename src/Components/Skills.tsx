@@ -8,7 +8,6 @@ import {
   Sparkles,
   Star,
   TrendingUp,
-  Award
 } from "lucide-react";
 
 const Skills: React.FC = () => {
